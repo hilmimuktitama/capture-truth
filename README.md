@@ -1,5 +1,8 @@
 # Capture Truth
 
+> **Archived (December 2026).** This project is no longer maintained. The code
+> stays here for reference, and no further releases are planned.
+
 Capture Truth converts already-exported operational material into a provenance-preserving evidence pack. It does not determine truth.
 
 Truth Tools is an evidence-first technical-program reliability toolkit combining provenance-preserving evidence intake, defensible timeline compilation, agent-guided status synthesis, and deterministic pre-publication review.
